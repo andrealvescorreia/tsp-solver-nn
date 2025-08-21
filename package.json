@@ -1,10 +1,9 @@
 {
   "name": "tsp-solver-nn",
-  "private": "false",
   "version": "1.0.0",
   "description": "A Typescript implementation of the Nearest Neighbor with 2-opt and 3-opt optimizations to solve the travelling salesman problem (TSP).",
   "repository": {
-    "url": "https://github.com/andrealvescorreia/tsp-solver-nn"
+    "url": "git+https://github.com/andrealvescorreia/tsp-solver-nn.git"
   },
   "main": "./dist/index.js",
   "module": "./dist/index.mjs",
